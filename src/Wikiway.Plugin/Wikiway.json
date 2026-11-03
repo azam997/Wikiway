@@ -12,5 +12,6 @@
     "quest",
     "npc",
     "item"
-  ]
+  ],
+  "IconUrl": "https://raw.githubusercontent.com/azam997/Wikiway/master/src/Wikiway.Plugin/images/icon.png"
 }
