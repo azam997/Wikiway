@@ -20,6 +20,7 @@
         "LoadSync":  false,
         "CanUnloadAsync":  false,
         "LoadPriority":  0,
+        "IconUrl":  "https://raw.githubusercontent.com/azam997/Wikiway/master/src/Wikiway.Plugin/images/icon.png",
         "Punchline":  "Ask about NPCs, quests, items and more without leaving the game.",
         "AcceptsFeedback":  true,
         "DownloadLinkInstall":  "https://github.com/azam997/Wikiway/releases/latest/download/latest.zip",
@@ -28,6 +29,6 @@
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "TestingAssemblyVersion":  "1.1.0.3",
-        "LastUpdate":  1793746510
+        "LastUpdate":  1793747315
     }
 ]
