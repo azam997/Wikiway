@@ -31,7 +31,10 @@ carry a descriptive User-Agent, and are cached on disk under the plugin's
 config directory. Wiki lookups can be turned off entirely in the config window,
 which leaves the plugin fully offline.
 
-## Building
+## Installation
+This can be installed as a custom repository with the following link: https://raw.githubusercontent.com/azam997/Wikiway/master/repo.json (until approved by Dalamud :3?)
+
+## Building the dev version
 
 Requires .NET 10 SDK and a Dalamud dev install (comes with XIVLauncher after
 launching the game once).
